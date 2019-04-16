@@ -15,7 +15,7 @@ I'll assume that everyone is using a UNIX machine for the following instructions
     * run `firebase login`, follow instructions on terminal, sign in with ur uchciago email
     * run `firebase list` to verify that you've signed in, you should see a list of firebase projects, and bikeshop should be one of them
 * `cd` into the `bikeshop-webapp` file that you've cloned 
-* run `firebase serve` to start hosting your files locally, you should get a message that says `hosting: Serving hosting files from: public` `hosting: Local server: http://localhost:5000' or some other port number other than 5000
+* run `firebase serve` to start hosting your files locally, you should get a message that says `hosting: Serving hosting files from: public` and `hosting: Local server: http://localhost:5000' or some other port number other than 5000
 * Go to any browser on your laptop, type in `http://localhost:5000', you should see the demo page I presented on our first meeting 
 
 ## Editing 
