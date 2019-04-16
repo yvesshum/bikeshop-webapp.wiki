@@ -16,7 +16,7 @@ I'll assume that everyone is using a UNIX machine for the following instructions
     * run `firebase list` to verify that you've signed in, you should see a list of firebase projects, and bikeshop should be one of them
 * `cd` into the `bikeshop-webapp` file that you've cloned 
 * run `firebase serve` to start hosting your files locally, you should get a message that says `hosting: Serving hosting files from: public` and `hosting: Local server: http://localhost:5000` or some other port number other than 5000
-* Go to any browser on your laptop, type in `http://localhost:5000', you should see the demo page I presented on our first meeting 
+* Go to any browser on your laptop, type in `http://localhost:5000' (or any other port number that was displayed above), you should see the demo page I presented on our first meeting 
 
 ## Editing 
 You can now edit the .html page under `bikeshop-webapp/public/index.html'
@@ -27,3 +27,4 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 * No need to restart `firebase serve` every time you edit, just leave it running in the background 
 ### Note: 
 * Do not use `firebase deploy`, well at least not for now.
+* You shouldn't have to change the firebase config variable
