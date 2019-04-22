@@ -50,7 +50,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
     * You should see a data entry pop up  
 * Next we want to first setup a blank html page to start coding in 
     * Create a new .html file and insert the following code, this is typical html boilerplate 
-``` 
+```html
 <!DOCTYPE html>
 <html>
   <head> 
@@ -64,7 +64,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 ```
 * We want to initialize our html's connection to Firebase, so we run the following scripts in the `<head>` tag
 
-```
+```html
 <!DOCTYPE html>
 <html>
   <head> 
@@ -92,7 +92,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 ```
 * You can try doing `firebase serve` in the terminal (at the same directory as your current html code) to see if the code runs, you should see a line of text that says "placeholder text" 
 * Now let's try to read data from Firestore, add a pair of `<script>` tags below, as shown in the following code 
-```
+```html
 <!DOCTYPE html>
 <html>
   <head> 
@@ -137,7 +137,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
     * The data did not update in real time because we only did a _1-time_ call to Firestore asking for data _once_ 
     * In order to make this update in real time, we need to add an event listener. 
 * Insert the following code in a new `<script></script>` tag as shown below: 
-```
+```html
 <!DOCTYPE html>
 <html>
   <head> 
@@ -189,4 +189,4 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
     * Note that there's a difference between adding and updating data. Make sure you read the documentation carefully to avoid overwriting data when you don't want to. 
 
 ## I am Task 2
-* 
+* You've seen in Week 3's meeting how to display a text element's (i.e. `<h1>`) value. Try doing something similar to our `<h1 id = "h1ID">placeholder text</h1>`, where the text element updates when there is a change in Firestore value. Hint: use `.innerText`
