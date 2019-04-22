@@ -179,4 +179,4 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 
 </html>
 ```
-to be continued 
+* Save and reload the page, then change the data on Firestore and you should see magic happen!
