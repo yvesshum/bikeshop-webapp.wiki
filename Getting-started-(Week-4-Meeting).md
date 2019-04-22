@@ -46,3 +46,8 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
     * Make up some fields that you like e.g. "Name", "Age" 
     * Save 
     * You should see a data entry pop up  
+* Next we want to first setup a blank html page to start coding in 
+    * Create a new .html file and insert the following code 
+    `<!DOCTYPE html>
+     <html>
+    `
