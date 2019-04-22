@@ -182,3 +182,11 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 </html>
 ```
 * Save and reload the page, then change the data on Firestore and you should see magic happen!
+* So far I've shown you how to read data, though writing data is also important. Check out the [link](https://cloud.google.com/firestore/docs/manage-data/add-data) to see how adding data is done. 
+
+## I am Task 1
+* your task now is to attempt to add data to your collection in Firestore. (You don't have to make a visual interface for this i.e. using html and buttons and textfields, just code this in pure javascript) 
+    * Note that there's a difference between adding and updating data. Make sure you read the documentation carefully to avoid overwriting data when you don't want to. 
+
+## I am Task 2
+* 
