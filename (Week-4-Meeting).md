@@ -195,3 +195,5 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 ## Task 3
 * Now make the visual interface for Task 1, check out the code in index.html if you're stuck. The visual interface should look like a submission form, with text areas and a button to submit. 
     * Check out how I programmed the submit button to have an event listener to trigger a submission action in index.html
+## Task 4
+* Investigate ways to display a record of data. Since we have many fields (let's assume there are 5 fields), we want to figure out a cool way to display this data. Be creative! 
