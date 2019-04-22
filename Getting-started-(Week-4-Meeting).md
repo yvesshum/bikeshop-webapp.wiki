@@ -1,3 +1,7 @@
+# Aims of this meeting: 
+1. Get started with our development environment 
+2. Attempt to build mock-up elements to learn firebase and javascript and html w/ css 
+
 # Getting started! 
 
 I'll assume that everyone is using a UNIX machine for the following instructions (I have no clue how to use windows command prompt)
@@ -28,3 +32,17 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 ### Note: 
 * Do not use `firebase deploy`, well at least not for now.
 * You shouldn't have to change the firebase config variable
+
+# Let's try to build something
+## Firestore configuration
+* Since we have many people trying to use a database, let's do some setup to make sure no one edits someone else's data 
+* To learn about Firestore, let's assign ourselves a **collection** to mess around with 
+    * Go to firebase console `console.firebase.google.com` 
+    * Click on **Database** under Develop
+    * Click on **Cloud Firestore** 
+    * Click on the blue **Add collection** button 
+    * Type your name for **Collection ID** 
+    * Type anything in **Document ID** e.g. "Person" (**Document ID** is a _record_ of a _collection_ i.e. a patient record of a collection of patients)
+    * Make up some fields that you like e.g. "Name", "Age" 
+    * Save 
+    * You should see a data entry pop up  
