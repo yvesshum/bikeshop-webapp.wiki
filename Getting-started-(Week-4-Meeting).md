@@ -28,7 +28,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 * Use any text editor you want, I prefer webstorm/atom 
     * Uni students get free webstorm licenses for a year (this can be renewed if you show evidence of your student status next year I think) 
 * Edit away, save
-    * If you are unfamiliar with html and JS, I suggest reading [this](https://www.w3schools.com/html/html_intro.asp) and [that] (https://www.w3schools.com/js/js_intro.asp). We'll build up more JS knowledge along the way 
+    * If you are unfamiliar with html and JS, I suggest reading [this](https://www.w3schools.com/html/html_intro.asp) and [that](https://www.w3schools.com/js/js_intro.asp). We'll build up more JS knowledge along the way 
 * Return to your browser and refresh the page so it gets the new .html "code"
 * No need to restart `firebase serve` every time you edit, just leave it running in the background 
 ### Note: 
