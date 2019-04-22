@@ -4,8 +4,11 @@
 
 
 # Getting started! 
+Please Git clone + pull if you haven't already!
 
-I'll assume that everyone is using a UNIX machine for the following instructions (I have no clue how to use windows command prompt)
+You should've received an invite from firebase! Please tell me if I messed up somehow!
+
+I'll assume that everyone is using a UNIX machine for the following instructions (I have no clue how to use windows...)
 
 ## Set up
 * Start by installing node js (We just want `npm`, if you already have `npm` then skip this step) 
@@ -32,7 +35,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 * Return to your browser and refresh the page so it gets the new .html "code"
 * No need to restart `firebase serve` every time you edit, just leave it running in the background 
 ### Note: 
-* Do not use `firebase deploy`, well at least not for now.
+* Do not use `firebase deploy`, well at least not for now
 * You shouldn't have to change the firebase config variable
 
 # Let's try to build something
