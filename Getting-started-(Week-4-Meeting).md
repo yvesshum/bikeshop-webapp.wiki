@@ -60,7 +60,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 
 </html>
 ```
-    * We want to initialize our html's connection to Firebase, so we run the following scripts in the `<head>` tag
+* We want to initialize our html's connection to Firebase, so we run the following scripts in the `<head>` tag
 
 ```
 <!DOCTYPE html>
@@ -88,8 +88,8 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 
 </html>
 ```
-    * You can try doing `firebase serve` in the terminal (at the same directory as your current html code) to see if the code runs, you should see a line of text that says "placeholder text" 
-    * Now let's try to read data from Firestore, add a pair of `<script>` tags below, as shown in the following code 
+* You can try doing `firebase serve` in the terminal (at the same directory as your current html code) to see if the code runs, you should see a line of text that says "placeholder text" 
+* Now let's try to read data from Firestore, add a pair of `<script>` tags below, as shown in the following code 
 ```
 <!DOCTYPE html>
 <html>
@@ -123,18 +123,18 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 
 </html>
 ```
-    * Refresh the page and see that everything should more or less work
-    * Since we called `console.log(doc.data())`, we should check the console for what it returned (`console.log` is kinda like print)
-        * (If you were using Chrome)right click on the webpage and click "inspect" --> "Console" (on the top bar of the inspect window that popped up)
-        * Don't fret about the errors for now 
-        * You should see it return an item `Document data: Object', click to expand it (Note: If this isn't appearing double check your code or seek help), you should see the item you retrieved from Firestore 
-    * Head over back to Firestore, where you created your collection, try editing the data that you retrieved i.e. change the value of the field to something else 
-    * Go back to your webpage console and see if any magic happened 
-    * Note that the value did not update, try refreshing the page while keeping your console up
-        * You should see the new data now!
-        * The data did not update in real time because we only did a _1-time_ call to Firestore asking for data _once_ 
-        * In order to make this update in real time, we need to add an event listener. 
-    * Insert the following code in a new `<script></script>` tag as shown below: 
+* Refresh the page and see that everything should more or less work
+* Since we called `console.log(doc.data())`, we should check the console for what it returned (`console.log` is kinda like print)
+    * (If you were using Chrome)right click on the webpage and click "inspect" --> "Console" (on the top bar of the inspect window that popped up)
+    * Don't fret about the errors for now 
+    * You should see it return an item `Document data: Object', click to expand it (Note: If this isn't appearing double check your code or seek help), you should see the item you retrieved from Firestore 
+* Head over back to Firestore, where you created your collection, try editing the data that you retrieved i.e. change the value of the field to something else 
+* Go back to your webpage console and see if any magic happened 
+* Note that the value did not update, try refreshing the page while keeping your console up
+    * You should see the new data now!
+    * The data did not update in real time because we only did a _1-time_ call to Firestore asking for data _once_ 
+    * In order to make this update in real time, we need to add an event listener. 
+* Insert the following code in a new `<script></script>` tag as shown below: 
 ```
 <!DOCTYPE html>
 <html>
