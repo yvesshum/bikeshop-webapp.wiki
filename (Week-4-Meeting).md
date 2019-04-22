@@ -185,12 +185,12 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 * So far I've shown you how to read data, though writing data is also important. Check out the [link](https://cloud.google.com/firestore/docs/manage-data/add-data) to see how adding data is done. 
 
 ## I am Task 1
-* your task now is to attempt to add data to your collection in Firestore. (You don't have to make a visual interface for this i.e. using html and buttons and textfields, just code this in pure javascript) 
+* your task now is to attempt to add data to your collection in Firestore. (You don't have to make a visual interface _yet_ for this i.e. using html and buttons and textfields, just code this in pure javascript) 
     * Note that there's a difference between adding and updating data. Make sure you read the documentation carefully to avoid overwriting data when you don't want to. 
 
 ## I am Task 2
 * You've seen in Week 3's meeting how to display a text element's (i.e. `<h1>`) value. Try doing something similar to our `<h1 id = "h1ID">placeholder text</h1>`, where the text element updates when there is a change in Firestore value. Hint: we've already written the framework to detect changes, just figure out how to change html elements through Javascript
 
-
-
-
+## I am Task 3
+* Now make the visual interface for Task 1, check out the code in index.html if you're stuck. The visual interface should look like a submission form, with text areas and a button to submit. 
+    * Check out how I programmed the submit button to have an event listener to trigger a submission action in index.html
