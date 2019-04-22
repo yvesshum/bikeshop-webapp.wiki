@@ -47,7 +47,15 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
     * Save 
     * You should see a data entry pop up  
 * Next we want to first setup a blank html page to start coding in 
-    * Create a new .html file and insert the following code 
-    `<!DOCTYPE html>` \n
-    \t `<html>`
-    
+    * Create a new .html file and insert the following code, this is typical html boilerplate 
+``` 
+<!DOCTYPE html>
+<html>
+  <head> 
+  </head>
+
+  <body>
+  </body>
+
+</html>
+```
