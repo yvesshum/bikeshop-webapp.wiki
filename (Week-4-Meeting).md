@@ -4,9 +4,6 @@
 
 
 # Getting started! 
-Please Git clone + pull if you haven't already!
-
-You should've received an invite from firebase! Please tell me if I messed up somehow!
 
 I'll assume that everyone is using a UNIX machine for the following instructions (I have no clue how to use windows...)
 
