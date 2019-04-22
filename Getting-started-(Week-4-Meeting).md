@@ -55,7 +55,128 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
   </head>
 
   <body>
+     <h1 id = "h1ID">placeholder text</h1>
   </body>
 
 </html>
 ```
+    * We want to initialize our html's connection to Firebase, so we run the following scripts in the `<head>` tag
+
+```
+<!DOCTYPE html>
+<html>
+  <head> 
+    <script src="https://www.gstatic.com/firebasejs/5.9.3/firebase.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/5.9.3/firebase-firestore.js"></script>
+        <script>
+            // Initialize Firebase, this is always necessary
+            var config = {
+                apiKey: "AIzaSyA39Jp3rVTwBrn__rkjbAFp2EZalfZVHYs",
+                authDomain: "bikeshoptesting-9e034.firebaseapp.com",
+                databaseURL: "https://bikeshoptesting-9e034.firebaseio.com",
+                projectId: "bikeshoptesting-9e034",
+                storageBucket: "bikeshoptesting-9e034.appspot.com",
+                messagingSenderId: "50618401035"
+            };
+            firebase.initializeApp(config);
+        </script>
+  </head>
+
+  <body>
+    <h1 id = "h1ID">placeholder text</h1>
+  </body>
+
+</html>
+```
+    * You can try doing `firebase serve` in the terminal (at the same directory as your current html code) to see if the code runs, you should see a line of text that says "placeholder text" 
+    * Now let's try to read data from Firestore, add a pair of `<script>` tags below, as shown in the following code 
+```
+<!DOCTYPE html>
+<html>
+  <head> 
+    <script src="https://www.gstatic.com/firebasejs/5.9.3/firebase.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/5.9.3/firebase-firestore.js"></script>
+        <script>
+            // Initialize Firebase, this is always necessary
+            var config = {
+                apiKey: "AIzaSyA39Jp3rVTwBrn__rkjbAFp2EZalfZVHYs",
+                authDomain: "bikeshoptesting-9e034.firebaseapp.com",
+                databaseURL: "https://bikeshoptesting-9e034.firebaseio.com",
+                projectId: "bikeshoptesting-9e034",
+                storageBucket: "bikeshoptesting-9e034.appspot.com",
+                messagingSenderId: "50618401035"
+            };
+            firebase.initializeApp(config);
+        </script>
+  </head>
+
+  <body>
+    <h1 id = "h1ID">placeholder text</h1>
+  </body>
+  <script>
+    var db = firebase.firestore(); 
+    docRef = db.collection("<your collection's name here>").doc("<your document's name here>"); 
+    docRef.get().then((doc) => {
+      console.log(doc.data());
+    });
+  </script> 
+
+</html>
+```
+    * Refresh the page and see that everything should more or less work
+    * Since we called `console.log(doc.data())`, we should check the console for what it returned (`console.log` is kinda like print)
+        * (If you were using Chrome)right click on the webpage and click "inspect" --> "Console" (on the top bar of the inspect window that popped up)
+        * Don't fret about the errors for now 
+        * You should see it return an item `Document data: Object', click to expand it (Note: If this isn't appearing double check your code or seek help), you should see the item you retrieved from Firestore 
+    * Head over back to Firestore, where you created your collection, try editing the data that you retrieved i.e. change the value of the field to something else 
+    * Go back to your webpage console and see if any magic happened 
+    * Note that the value did not update, try refreshing the page while keeping your console up
+        * You should see the new data now!
+        * The data did not update in real time because we only did a _1-time_ call to Firestore asking for data _once_ 
+        * In order to make this update in real time, we need to add an event listener. 
+    * Insert the following code in a new `<script></script>` tag as shown below: 
+```
+<!DOCTYPE html>
+<html>
+  <head> 
+    <script src="https://www.gstatic.com/firebasejs/5.9.3/firebase.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/5.9.3/firebase-firestore.js"></script>
+        <script>
+            // Initialize Firebase, this is always necessary
+            var config = {
+                apiKey: "AIzaSyA39Jp3rVTwBrn__rkjbAFp2EZalfZVHYs",
+                authDomain: "bikeshoptesting-9e034.firebaseapp.com",
+                databaseURL: "https://bikeshoptesting-9e034.firebaseio.com",
+                projectId: "bikeshoptesting-9e034",
+                storageBucket: "bikeshoptesting-9e034.appspot.com",
+                messagingSenderId: "50618401035"
+            };
+            firebase.initializeApp(config);
+        </script>
+  </head>
+
+  <body>
+    <h1 id = "h1ID">placeholder text</h1>
+  </body>
+  <script>
+    var db = firebase.firestore(); 
+    docRef = db.collection("<your collection's name here>").doc("<your document's name here>"); 
+    docRef.get().then((doc) => {
+      console.log(doc.data());
+    });
+  </script> 
+
+  <script>
+    var db = firebase.firestore();
+        docRef = db.collection("<your collection's name here>").doc("<your document's name here>")
+            .onSnapshot({
+            // Listen for document changes (metadata is just non local changes in data in this case) 
+            includeMetadataChanges: true 
+        }, function(doc) {
+            console.log('new val: ', doc.data())
+        });
+  </script>
+
+</html>
+```
+to be continued 
