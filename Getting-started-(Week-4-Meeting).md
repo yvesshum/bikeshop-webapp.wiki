@@ -189,4 +189,8 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
     * Note that there's a difference between adding and updating data. Make sure you read the documentation carefully to avoid overwriting data when you don't want to. 
 
 ## I am Task 2
-* You've seen in Week 3's meeting how to display a text element's (i.e. `<h1>`) value. Try doing something similar to our `<h1 id = "h1ID">placeholder text</h1>`, where the text element updates when there is a change in Firestore value. Hint: use `.innerText`
+* You've seen in Week 3's meeting how to display a text element's (i.e. `<h1>`) value. Try doing something similar to our `<h1 id = "h1ID">placeholder text</h1>`, where the text element updates when there is a change in Firestore value. Hint: we've already written the framework to detect changes, just figure out how to change html elements through Javascript
+
+
+
+
