@@ -90,7 +90,7 @@ You can now edit the .html page under `bikeshop-webapp/public/index.html'
 
 </html>
 ```
-* You can try doing `firebase serve` in the terminal (at the same directory as your current html code) to see if the code runs, you should see a line of text that says "placeholder text" 
+* Refresh the page, you should see a line of text that says "placeholder text"!
 * Now let's try to read data from Firestore, add a pair of `<script>` tags below, as shown in the following code 
 ```html
 <!DOCTYPE html>
