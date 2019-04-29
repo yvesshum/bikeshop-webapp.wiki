@@ -10,7 +10,12 @@ https://www.w3schools.com/css/css_syntax.asp
 We don't really have a set design scheme, but just try and follow the squarespace site's design.
 
 Don't worry too much about design, for now, the most important part is to first get things to work. 
+
+
 --------------------
+
+
+
 Now that you all have a basic understanding of how HTML, javascript, and firebase work, we should try to research on how to make certain items or "components". 
 
 Here is a list of items that we would want to build: 
