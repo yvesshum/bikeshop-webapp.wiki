@@ -1,7 +1,7 @@
 Hi all, welcome back!
 
 --------------- 
-As you're reading this I'm about to/I have show(n) you how to use our client's square space page. You can explore their website's default HTML tags like <h1> and <p>, to see how they look and play around with CSS. 
+As you're reading this I'm about to/I have show(n) you how to use our client's square space page. You can explore their website's default HTML tags like h1 and p, to see how they look and play around with CSS. 
 Some of these links may help with css styling 
 https://www.quora.com/How-do-I-embed-CSS-in-HTML
 https://www.w3schools.com/css/css_positioning.asp
