@@ -89,7 +89,11 @@ Here is a list of items that we would want to build:
     
 
 5. A way to query documents based on selected fields i.e. show all the document's name, age fields (this would potentially be part of a staff dashboard for some basic data analysis)
-    * Write a function to query documents as per the description
+    * Given a list of fields, write a function that outputs the field values of each document for each given field
+    * Just using console.log and outputting is fine for now
+    * Firebase should have its own 
+    * Some of these links may help
+    * 
 
 Maybe later 
 6. A way to select the record that you want to display, update, or delete (This relies on the other parts) 
