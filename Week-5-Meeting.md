@@ -1,4 +1,4 @@
-Hi all, welcome back!
+Hi all, welcome back :)!
 
 --------------- 
 As you're reading this I'm about to/I have show(n) you how to use our client's square space page. You can explore their website's default HTML tags like h1 and p, to see how they look and play around with CSS. 
@@ -39,6 +39,7 @@ Here is a list of items that we would want to build:
 2. A component to fetch and display a particular record (with an unknown number of fields, could be a really long form)
     * So since a volunteer's record can be lengthened (i.e. having more fields added like "home address" for example), we need a way to display this data (building the html display from javascript) 
     * This is similar to the task 1, though please discuss amongst yourselves what's the best way to display it.  
+    * You'll need to Make up some fake data in the **Data** collection, using the fields from **Global** -> **New Volunteer fields**
     * Some of these links may help: 
     * https://firebase.google.com/docs/firestore/query-data/get-data
     * https://stackoverflow.com/questions/8749236/create-table-with-jquery-append
@@ -51,6 +52,26 @@ Here is a list of items that we would want to build:
           </head>```
 
 3. An interface to delete a record from a collection, or an entire collection (This will probably show all records/collections, and prompt the user for what to delete) 
-4. An interface to update a record
-5. A way to select the record that you want to display, update, or delete
-6. A way to view certain fields for all the records (this would potentially be part of a staff dashboard for some basic data analysis)
+    * Make up some fake data in the **Data** collection, using the fields from **Global** -> **New Volunteer fields**
+    * So we have a list of documents in our **Data**, we want a way to quickly display some elements, maybe just ID and First/Last name will be fine for each document. We also want a way for the user to select which record to delete and then delete it off firestore
+    * Note: When testing this, pls don't delete random data or you might delete some other group's testing data 
+    * Some of these links may help: 
+    * https://firebase.google.com/docs/firestore/query-data/get-data
+    * https://firebase.google.com/docs/firestore/manage-data/delete-data
+    * https://www.w3schools.com/js/js_array_methods.asp
+    * https://stackoverflow.com/questions/8749236/create-table-with-jquery-append
+    * https://www.codereadability.com/constructing-html-with-templates/ 
+         * Note: to use jQuery you should include it in the header like this: 
+         ```
+          <head>
+            some other firebase header stuff that belongs here
+            <script src="jquery-3.3.1.min.js"></script>
+          </head>```
+
+4. An interface to update a record (This is a little more difficult) 
+
+5. A way to query documents based on selected fields i.e. show all the document's name, age fields (this would potentially be part of a staff dashboard for some basic data analysis)
+
+
+Maybe later 
+6. A way to select the record that you want to display, update, or delete (This relies on the other parts) 
