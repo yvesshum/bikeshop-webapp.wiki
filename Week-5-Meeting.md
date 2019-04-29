@@ -1,6 +1,17 @@
 Hi all, welcome back!
 
-Now that you all have a basic understanding of how html, javascript, and firebase work, we should try to research on how to make certain items or "components" 
+--------------- 
+As you're reading this I'm about to/I have show(n) you how to use our client's square space page. You can explore their website's default HTML tags like <h1> and <p>, to see how they look and play around with CSS. 
+Some of these links may help with css styling 
+https://www.quora.com/How-do-I-embed-CSS-in-HTML
+https://www.w3schools.com/css/css_positioning.asp
+https://www.w3schools.com/css/css_syntax.asp 
+
+We don't really have a set design scheme, but just try and follow the squarespace site's design.
+
+Don't worry too much about design, for now, the most important part is to first get things to work. 
+--------------------
+Now that you all have a basic understanding of how HTML, javascript, and firebase work, we should try to research on how to make certain items or "components". 
 
 Here is a list of items that we would want to build: 
 1. A form to capture data from a list of fields, and create a new record from it
@@ -8,8 +19,10 @@ Here is a list of items that we would want to build:
     * There should be a new _collection_ in firebase **Global** and a _document_ **New Volunteer Fields**. 
     * Write a script to get the fields from this document, and generate an html form for data capture 
     * This form should have a submit button at the bottom, which sends the data to the firestore *collection* **Data**, as a new document (leave the document name blank for it to auto-generate an ID) 
+    * Please discuss amongst yourselves how all of this should look like 
     * Some of these links should help 
     * https://firebase.google.com/docs/firestore/query-data/get-data
+    * https://firebase.google.com/docs/firestore/manage-data/add-data
     * https://www.codereadability.com/constructing-html-with-templates/ 
          * Note: to use jQuery you should include it in the header like this: 
          ```
@@ -19,6 +32,19 @@ Here is a list of items that we would want to build:
           </head>```
 
 2. A component to fetch and display a particular record (with an unknown number of fields, could be a really long form)
+    * So since a volunteer's record can be lengthened (i.e. having more fields added like "home address" for example), we need a way to display this data (building the html display from javascript) 
+    * This is similar to the task 1, though please discuss amongst yourselves what's the best way to display it.  
+    * Some of these links may help: 
+    * https://firebase.google.com/docs/firestore/query-data/get-data
+    * https://stackoverflow.com/questions/8749236/create-table-with-jquery-append
+    * https://www.codereadability.com/constructing-html-with-templates/ 
+         * Note: to use jQuery you should include it in the header like this: 
+         ```
+          <head>
+            some other firebase header stuff that belongs here
+            <script src="jquery-3.3.1.min.js"></script>
+          </head>```
+
 3. An interface to delete a record from a collection, or an entire collection (This will probably show all records/collections, and prompt the user for what to delete) 
 4. An interface to update a record
 5. A way to select the record that you want to display, update, or delete
