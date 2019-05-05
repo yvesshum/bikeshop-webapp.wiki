@@ -3,7 +3,8 @@
 ## Set up (I'm sure you know this already) 
 Do ```bash 
 git clone https://github.com/yvesshum/bikeshop-webapp/
-```, this will clone the entire git repository to wherever your terminal path is 
+```
+, this will clone the entire git repository to wherever your terminal path is 
 
 By default, the branch will be **master** 
 
