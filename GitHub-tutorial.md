@@ -1,7 +1,7 @@
 # Hi! Here's a rough guide to using GitHub for our project!
 
 ## Set up (I'm sure you know this already) 
-Do ```bash 
+```bash 
 git clone https://github.com/yvesshum/bikeshop-webapp/
 ```
 , this will clone the entire git repository to wherever your terminal path is 
