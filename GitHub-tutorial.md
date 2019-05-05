@@ -1,7 +1,8 @@
 # Hi! Here's a rough guide to using GitHub for our project!
 
 ## Set up (I'm sure you know this already) 
-Do `git clone https://github.com/yvesshum/bikeshop-webapp/`, this will clone the entire git repository to wherever your terminal path is 
+Do ```bash 
+git clone https://github.com/yvesshum/bikeshop-webapp/```, this will clone the entire git repository to wherever your terminal path is 
 
 By default, the branch will be **master** 
 
