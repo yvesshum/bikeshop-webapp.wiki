@@ -16,7 +16,7 @@ displayFields() {
 This code would log an empty variable, as it doesn't wait for getFields to be completed before moving on to log it. This is a huge problem.
 
 Let's see how this is solved when we make Firestore calls 
-```
+```javascript
 docRef.get().then(function(doc) {
                     console.log("Document data:", doc.data());
             });
@@ -29,7 +29,7 @@ A `Promise` is exactly what you think it is. The firebase promises to send a val
 So what's being done here is that instead of logging the `get()` function to a variable, we pipe it forwards, where the `.then()` command waits for `docRef.get()` to `resolve` its `Promise`. 
 
 This is all good and all, but think about what happens when we have to make multiple sequential database calls and wait for multiple promises? 
-```
+```javascript
 docRef.get().then(function(doc) {
                     var data1 = doc;
                     docRef2.get().then(function(doc2){
