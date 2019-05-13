@@ -19,10 +19,10 @@ Let's see how this is solved when we make Firestore calls
 ```
 docRef.get().then(function(doc) {
                     console.log("Document data:", doc.data());
-            }
+            });
 ```
 
-Notice how there is a `then` code. `then` takes in a resolved `Promise` sent by Firebase, and sends it into its argument (the `function(doc){}` block) for instructions. 
+Notice how there is a `then()` code. `then()` takes in a resolved `Promise` sent by Firebase, and sends it into its argument (the `function(doc){}` block) for instructions. 
 
 A `Promise` is exactly what you think it is. The firebase promises to send a value to our javascript code. When this promise is fulfilled or `resolved`, `then` we do something to it. 
 
