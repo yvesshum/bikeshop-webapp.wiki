@@ -7,6 +7,8 @@ Teams can be divided as follows:
 2. Page to display 1 record nicely 
 3. Table to display all data records (I recommend Tabulator Package) 
 
+You can find more information on the Projects page under Youth Roster.
+
 Please take a look at the code in the Inventory branch, it will definitely help. 
 
 If you are unfamiliar with async functions, please head to the "Async" wiki page
