@@ -7,7 +7,7 @@ In Javascript, code that is within a script runs simultaneously and continuous.
 For example, say we have a function to get data from the database and one to display it i.e. `getFields()` and `displayFields()`. `getFields()` makes a database call to grab the data over the internet, a somewhat slow process. 
 
 Take a look at the following code: 
-```
+```javascript
 displayFields() { 
     var fields = getFields();
     console.log(fields);
