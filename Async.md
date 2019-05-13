@@ -38,4 +38,78 @@ docRef.get().then(function(doc) {
                     }
             });
 ```
+This is absolutely disgusting. So we introduce a new concept: Async/Await 
 
+Please read this link https://javascript.info/async-await, just skim through enough to understand what the code in Inventory is doing. 
+
+Once you've done that, consider this example in the inventory code.
+```javascript
+async getInventory() {
+        var snapshot = await this.ref.get();
+        var data = this.formatCollection(snapshot);
+        return new Promise(resolve => {
+            resolve(data);
+        })
+    }
+
+async makeTable() {
+        var input = await this.getInventory();
+
+        var col = await this.getColumns();
+        var table = new Tabulator("#" + this.id, {
+            data: input,
+            layout: "fitColumns",
+            columns: col,
+            pagination: "local",
+            paginationSize: "10",
+            selectable: false,
+            addRowPos: "top",
+        });
+    }
+```
+
+Note that these are `methods` within a `class` so we don't write `async function` in front of every function but instead just `async`. Also, see that we used `this.ref` since we've already established the firebase ref in the constructor.
+
+Now let's break this code down line by line.
+
+First consider the function `async getInventory()`
+
+```javascript
+var snapshot = await this.ref.get();
+``` 
+This line waits for firebase to resolve its promise. It will halt all code beneath it (within the function obviously) until the `await` command is done, and assign what it got back as a variable `snapshot`
+
+
+```javascript 
+var data = this.formatCollection(snapshot);
+```
+Nothing asynchronously special about this line, just reformatting the data to be nicer.
+
+```javascript
+return new Promise(resolve => {
+            resolve(data);
+        })
+```
+Now this line is how we do a return statement in a `async function`. As the link suggests, an `async function` only returns Promises, though this Promise can contain whatever you want :). We can't just return the data itself, we must wrap it in a `Promise` to let JS know that we're resolving the Promise.
+
+Now that we have a framework to get data that is asynchronously friendly, we can then use this data. 
+
+Now the `async` aspect of `makeTable()` lies in this line: 
+```javacsript 
+var input = await this.getInventory();
+var col = this.getColumns(); 
+```
+Similar to `var snapshot = await this.ref.get();`, we have to use the await command to make sure the rest of the code halts before we get this data. 
+
+Afterward, we can just use the data normally as in 
+```javascript 
+var table = new Tabulator("#" + this.id, {
+            data: input,
+            layout: "fitColumns",
+            columns: col,
+            pagination: "local",
+            paginationSize: "10",
+            selectable: false,
+            addRowPos: "top",
+        });
+```
