@@ -1,6 +1,6 @@
 Welcome Back! 
 
-Please start working on the Youth Roster system. Don't bother with the exact fields, we just need to get the basic functionality done.  
+Please start working on the Youth Roster system if you've completed your mini-task from the previous weeks. Don't bother with the exact fields, we just need to get the basic functionality done.  
 
 Teams can be divided as follows: 
 1. Form to add data
