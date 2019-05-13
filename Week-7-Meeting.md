@@ -1,0 +1,12 @@
+Welcome Back! 
+
+Please start working on the Youth Roster system. Don't bother with the exact fields, we just need to get the basic functionality done.  
+
+Teams can be divided as follows: 
+1. Form to add data
+2. Page to display 1 record nicely 
+3. Table to display all data records (I recommend Tabulator Package) 
+
+Please take a look at the code in the Inventory branch, it will definitely help. 
+
+If you are unfamiliar with async functions, please head to the "Async" wiki page
