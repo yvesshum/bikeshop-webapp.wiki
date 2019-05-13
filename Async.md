@@ -28,5 +28,14 @@ A `Promise` is exactly what you think it is. The firebase promises to send a val
 
 So what's being done here is that instead of logging the `get()` function to a variable, we pipe it forwards, where the `.then()` command waits for `docRef.get()` to `resolve` its `Promise`. 
 
-
+This is all good and all, but think about what happens when we have to make multiple sequential database calls and wait for multiple promises? 
+```
+docRef.get().then(function(doc) {
+                    var data1 = doc;
+                    docRef2.get().then(function(doc2){
+                        var data2 = doc2;
+                        docRef3.get().then({you get the idea})
+                    }
+            });
+```
 
