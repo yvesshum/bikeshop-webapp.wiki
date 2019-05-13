@@ -95,7 +95,7 @@ Now this line is how we do a return statement in a `async function`. As the link
 Now that we have a framework to get data that is asynchronously friendly, we can then use this data. 
 
 Now the `async` aspect of `makeTable()` lies in this line: 
-```javacsript 
+```javascript 
 var input = await this.getInventory();
 var col = this.getColumns(); 
 ```
