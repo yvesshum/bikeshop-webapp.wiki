@@ -20,6 +20,9 @@ Spencer and Yves had a discussion with Experimental Station and Blackstone Bike 
 ### Long term usage
 - There is a new session or class for each school year and for summer
 - Need to mark which students are participating in each session
+- exporting data, getting rid of old inactive data 
+- tenure system (based on registration date or something else?), This this a multiplier to their hours earned 
+- querying and data export. They'll need to prepare data for grants, but those requirements change so there should be a way to query data. 
 
 ## Student page:
 - Registration page
