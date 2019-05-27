@@ -16,3 +16,6 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * Each document name is a unique ID
 * Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Active semesters etc.
 * e.g. GlobalYouthProfile -> 10001 -> First Name: "Yves", Last Name: "Shum", Active Semesters: ["S 19", "W 19"] etc.
+
+## Notes: 
+* 
