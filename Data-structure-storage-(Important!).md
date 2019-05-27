@@ -6,8 +6,6 @@ The way we're trying to store data is through minimal firestore usage as possibl
 
 **GlobalYouthProfile** - A collection to hold the profiles of all students
 
-**Current Active Youth** - A collection to hold a list of current active IDs (e.g. a list of IDs active for Summer 19), this is for faster lookup, where we don't have to filter all records every time 
-
 ## Detail specifications: 
 ### **GlobalFieldsCollection**
 * Each document name is the name of the form
@@ -15,4 +13,6 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * e.g. GlobalFieldsCollection -> Youth Order Form -> optional ["Notes], required["YouthID", "First Name", "Last Name"]
 
 ### **GlobalYouthProfile** 
-* Each 
+* Each document name is a unique ID
+* Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Active semesters etc.
+* e.g. GlobalYouthProfile -> 10001 -> First Name: "Yves", Last Name: "Shum", Active Semesters: ["S 19", "W 19"] etc.
