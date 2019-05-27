@@ -26,4 +26,4 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * Each document will store a set of fields and data, corresponding to GlobalFieldsCollection->Youth Order Form 
 
 ## Notes: 
-* 
+* Work log will appear under GlobalYouthProfile 
