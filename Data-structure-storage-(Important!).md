@@ -12,7 +12,7 @@ The way we're trying to store data is through minimal firestore usage as possibl
 ### **GlobalFieldsCollection**
 * Each document name is the name of the form
 * Each document has 2 fields (called `optional` and `required`), of type `array`, holding `Strings` of fields 
-* e.g. GlobalFieldsCollection -> Youth Order Form -> optional ["Notes], required["YouthID", "First Name", "Last Name"]
+* e.g. GlobalFieldsCollection -> Youth Order Form -> optional ["Notes"], required["YouthID", "First Name", "Last Name"]
 
 ### **GlobalYouthProfile** 
 * Each document name is a unique ID (Try to make this an increment from the most recent value) 
