@@ -6,7 +6,7 @@ The way we're trying to store data is through minimal firestore usage as possibl
 
 **GlobalYouthProfile** - A collection to hold the profiles of all students
 
-**GlobalOrders** - A collection to hold _all_ orders
+**GlobalOrders** - A collection to hold _all_ item orders
 
 ## Detail specifications: 
 ### **GlobalFieldsCollection**
@@ -24,8 +24,6 @@ The way we're trying to store data is through minimal firestore usage as possibl
     * To obtain current date just do `var d = new Date()`, then convert it to an ISO string `d = d.toISOString()` for firestore storage
     * To display ISO date in current browser's timezone, do `d = new Date(d)`. 
 * Each document will store a set of fields and data, corresponding to GlobalFieldsCollection->Youth Order Form 
-
-
 
 ## Notes: 
 * 
