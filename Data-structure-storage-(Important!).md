@@ -32,7 +32,7 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * Each document will store a set of fields and data, corresponding to GlobalFieldsCollection->Youth Order Form 
 * Statuses are as follows: (Pending/Approved/Complete), pending is the default when an order is created (funds are moved from `Current Hours` to `Pending Hours`, approved is when the staff acknowledges the order (funds are removed from `Pending Hours`, and complete is just to let people know that the youth has received the item) 
 
-### ** GlobalPendingHours** 
+### GlobalPendingHours
 * Each document ID is a ISO timestamp and last sign in time from GlobalYouthProfile e.g. 2019-05-27T07:15:43.902Z-2019-05-27T10:15:43.902Z
 * Each of these documents will have 5 fields corresponding to the 4 categories of approved work + Youth ID. Please take a look at GlobalPendingHours-> 2019-05-27T07:15:43.902Z if you're confused. 
 
