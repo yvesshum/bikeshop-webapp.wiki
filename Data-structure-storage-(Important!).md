@@ -18,7 +18,7 @@ The way we're trying to store data is through minimal firestore usage as possibl
 
 ### **GlobalYouthProfile** 
 * Each document name is a unique ID (let firestore auto-id generate this) 
-* Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Active semesters, Work Log, Order Log, last sign in etc.
+* Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Pending Hours,  Active semesters, Work Log, Order Log, last sign in etc.
 * e.g. GlobalYouthProfile -> 10001 -> First Name: "Yves", Last Name: "Shum", Active Semesters: ["S 19", "W 19"] etc.
 * Work Log should be a collection within the youth's document, where work log holds documents labelled by ISO date and fields corresponding to hours worked per category. Please take a look at GlobalYouthProfile->10001->Work Log->2019-05-27T07:15:43.902Z if you're confused. 
 * Order Log is the similar, where it is a collection within the youth's document. Each document in Order Log is labelled with the ISO date, with inner fields representing an order event(Item Cost, Item Name, Notes). Please take a look at GlobalYouthProfile->10001->Order Log->2019-05-27T07:15:43.902Z if you're confused. 
