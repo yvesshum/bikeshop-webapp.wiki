@@ -18,10 +18,11 @@ The way we're trying to store data is through minimal firestore usage as possibl
 
 ### **GlobalYouthProfile** 
 * Each document name is a unique ID (Try to make this an increment from the most recent value) 
-* Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Active semesters, Work Log, Order Log etc.
+* Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Active semesters, Work Log, Order Log, attendance etc.
 * e.g. GlobalYouthProfile -> 10001 -> First Name: "Yves", Last Name: "Shum", Active Semesters: ["S 19", "W 19"] etc.
 * Work Log should be a collection within the youth's document, where work log holds documents labelled by ISO date and fields corresponding to hours worked per category. Please take a look at GlobalYouthProfile->10001->Work Log->2019-05-27T07:15:43.902Z if you're confused. 
-* Order Log is the same, where it is a collection within the youth's document. Each document in Order Log is labelled with the ISO date, with inner fields representing an order event. Please take a look at GlobalYouthProfile->10001->Order Log->2019-05-27T07:15:43.902Z if you're confused. 
+* Order Log is the similar, where it is a collection within the youth's document. Each document in Order Log is labelled with the ISO date, with inner fields representing an order event(Item Cost, Item Name, Notes). Please take a look at GlobalYouthProfile->10001->Order Log->2019-05-27T07:15:43.902Z if you're confused. 
+* Attendance is stored as a field array, each element is a session 
 
 
 ### **GlobalPendingOrders**
@@ -36,4 +37,6 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * Each document will store documents labeled by ISO time stamp. There will be 5 fields corresponding to the 4 categories of approved work + Youth ID. Please take a look at GlobalPendingHours-> 2019-05-27T07:15:43.902Z if you're confused. 
 
 ## Notes: 
-* 
+* As you can see, going between GlobalYouthProfile and GlobalPendingHours/Orders is a bit of a hassle, and will require a little bit of data restructuring. But this is fine.
+* Example of hour logging 
+    * Youth signs in 
