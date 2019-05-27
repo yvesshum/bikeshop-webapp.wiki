@@ -18,11 +18,11 @@ The way we're trying to store data is through minimal firestore usage as possibl
 
 ### **GlobalYouthProfile** 
 * Each document name is a unique ID (let firestore auto-id generate this) 
-* Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Pending Hours,  Active semesters, Work Log, Order Log, last sign in etc.
+* Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Pending Hours,  Active semesters, Work Log, Order Log, Last Sign-In etc.
 * e.g. GlobalYouthProfile -> 10001 -> First Name: "Yves", Last Name: "Shum", Active Semesters: ["S 19", "W 19"] etc.
 * Work Log should be a collection within the youth's document, where work log holds documents labeled by ISO date and fields corresponding to hours worked per category. Please take a look at GlobalYouthProfile->10001->Work Log->2019-05-27T07:15:43.902Z if you're confused. 
 * Order Log is similar - it is a collection within the youth's document. Each document in Order Log is labeled with the ISO date, with inner fields representing an order event(Item Cost, Item Name, Notes). Please take a look at GlobalYouthProfile->10001->Order Log->2019-05-27T07:15:43.902Z if you're confused. 
-* Last sign in just refers to the sign in time when youth first enters 
+* Last Sign-In is the ISO date of their most recent check-in.
 
 
 ### **GlobalPendingOrders**
@@ -33,13 +33,13 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * Statuses are as follows: (Pending/Approved/Complete), pending is the default when an order is created (funds are moved from `Current Hours` to `Pending Hours`, approved is when the staff acknowledges the order (funds are removed from `Pending Hours`, and complete is just to let people know that the youth has received the item) 
 
 ### GlobalPendingHours
-* Each document ID is an ISO timestamp and last sign in time from GlobalYouthProfile e.g. 2019-05-27T07:15:43.902Z-2019-05-27T10:15:43.902Z
+* Each document ID is an ISO timestamp and Last Sign-In time from GlobalYouthProfile e.g. 2019-05-27T07:15:43.902Z-2019-05-27T10:15:43.902Z
 * Each of these documents will have 5 fields corresponding to the 4 categories of approved work + Youth ID. Please take a look at GlobalPendingHours-> 2019-05-27T07:15:43.902Z if you're confused. 
 
 ## Notes: 
 * As you can see, going between GlobalYouthProfile and GlobalPendingHours/Orders is a bit of a hassle, and will require a little bit of data restructuring. But this is fine.
 * Example flow of hour logging 
-    1. Youth signs in, selects name/ID and submits -> `last sign in` in `GlobalYouthProfile->ID` gets updated to current browser timestamp 
+    1. Youth signs in, selects name/ID and submits -> `Last Sign-In` in `GlobalYouthProfile->ID` gets updated to current browser timestamp 
     2. Youth signs out, selects name/ID and fills in categorical work hours -> `GlobalPendingHours` adds a new document with the time stamps, with data as ID + categorical work hours -> The sum of these hours are added into `GlobalYouthProfile's` pending hours 
    3. Staff sees `GlobalPendingHours`, approves the hours -> corresponding data from `GlobalPendingHours` gets restructured, and is sent to the `GlobalYouthProfile`'s `work log`->same entry from `GlobalPendingHours` is deleted -> `GlobalYouthProfile`'s `Pending Hours` is subtracted, and is added to `Current Hours` 
 
