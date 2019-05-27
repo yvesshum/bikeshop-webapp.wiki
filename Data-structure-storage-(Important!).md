@@ -15,7 +15,7 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * e.g. GlobalFieldsCollection -> Youth Order Form -> optional ["Notes], required["YouthID", "First Name", "Last Name"]
 
 ### **GlobalYouthProfile** 
-* Each document name is a unique ID
+* Each document name is a unique ID (Try to make this an increment from the most recent value) 
 * Each document has various fields necessary for a profile e.g. First Name, Last Name, DOB, Current hours, Active semesters etc.
 * e.g. GlobalYouthProfile -> 10001 -> First Name: "Yves", Last Name: "Shum", Active Semesters: ["S 19", "W 19"] etc.
 
