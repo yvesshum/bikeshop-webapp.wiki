@@ -23,6 +23,7 @@ The way we're trying to store data is through minimal firestore usage as possibl
 * Work Log should be a collection within the youth's document, where work log holds documents labeled by ISO date and fields corresponding to hours worked per category. Please take a look at GlobalYouthProfile->10001->Work Log->2019-05-27T07:15:43.902Z if you're confused. 
 * Order Log is similar - it is a collection within the youth's document. Each document in Order Log is labeled with the ISO date, with inner fields representing an order event(Item Cost, Item Name, Notes). Please take a look at GlobalYouthProfile->10001->Order Log->2019-05-27T07:15:43.902Z if you're confused. 
 * Last Sign-In is the ISO date of their most recent check-in.
+* ActivePeriods is an array of active periods, this is used for server-side querying and for reference as a flagger to see if a volunteer is active for a certain period. 
 
 
 ### **GlobalPendingOrders**
