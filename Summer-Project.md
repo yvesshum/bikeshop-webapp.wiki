@@ -1,6 +1,6 @@
 # Current pages and features required: 
 * **Youth Home Page** - List of features and links for youth to use. These links include _Hour Logging_, _Item Ordering__, _Profile lookup_
-* **Staff Home Page** - List of features and links for staff to use e.g. _Hour Logging Approval_, _Item Ordering Status/Approval_, _Profile lookup and edit_, _Adding skills to the skill list_
+* **Staff Home Page** - List of features and links for staff to use e.g. _Hour Logging Approval_, _Item Ordering Status/Approval_, _Profile lookup and edit_, _Adding skills to the skill list_, _Registering New Youth_
 * **General** - _Login security_, 
 
 # Current state of the project  
@@ -17,5 +17,7 @@
 * *Staff Profile lookup and edit*: Unknown, have to check with Vincent, Kate Ally Shriya etc.
 
 * *Staff Adding skills to skill list*: Unattempted 
+
+* *Registering New Youth*: Unattempted
 
 * *General Security*: Currently testing in authentication branch
