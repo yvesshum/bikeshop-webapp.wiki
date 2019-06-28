@@ -11,12 +11,13 @@
 * Check up on delegated work and responsibilities
 * Keep working if an extra feature is needed, and assign next bits of work and responsibilities
 
-Sun Jul 14 - Meeting 3
-Sun Jul 21 - Meeting 4
-Thu Aug 25 - Meet with client to show draft
-Sun Jul 28 - Meeting 5 (Yves will not be in chicago) 
-Sun Aug 04 - Meeting 6 
-Sun Aug 11 - Meeting 7
-Sun Aug 18 - Meeting 8
-Sun Aug 25 - Meeting 9 (Final Touches) 
-Tue Aug 27 - Project Due 
+## Sun Jul 14 - Meeting 3
+
+## Sun Jul 21 - Meeting 4
+## Thu Aug 25 - Meet with client to show draft
+## Sun Jul 28 - Meeting 5 (Yves will not be in chicago) 
+## Sun Aug 04 - Meeting 6 
+## Sun Aug 11 - Meeting 7
+## Sun Aug 18 - Meeting 8
+## Sun Aug 25 - Meeting 9 (Final Touches) 
+## Tue Aug 27 - Project Due 
