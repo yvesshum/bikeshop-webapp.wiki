@@ -6,6 +6,11 @@
 * Explanation of GitHub collaboration structure 
 * Explanation of Authentication
 * Delegating work and responsibilities
+- Develop Interface for managing Skills
+- Develop page and JS for profile editing 
+- Develop page and JS for profile lookup
+- Develop page and JS for approve logged hours 
+- Develop page and JS for enter hours 
 
 ## Sun Jul 07 - Meeting 2
 * Check up on delegated work and responsibilities
