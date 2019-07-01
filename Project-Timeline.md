@@ -20,7 +20,7 @@
 
 ## Sun Jul 21 - Meeting 4
 
-## Thu Aug 25 - Meet with client to show draft
+## Thu Jul 25 - Meet with client to show draft
 
 ## Sun Jul 28 - Meeting 5 (Yves will not be in chicago) 
 
