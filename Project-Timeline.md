@@ -11,10 +11,22 @@
   - Develop page and JS for profile lookup
   - Develop page and JS for approve logged hours 
   - Develop page and JS for enter hours 
+* Delegation: 
+  - Youth Order placing - Yves
+  - Check in/out - Jeffrey 
+  - Youth Profile Lookup - Vince/Kate
+  - Approving Orders - Yves
+  - Approving Hours - Lilian
+  - Profile Lookup and Editing - Kate
+  - Apron Skill manager - **TBD**
+  - Create New Users - Adam 
+  - Youth request Hours transfer - **TBD**
+  - Staff approve hours transfer - **TBD**
 
 ## Sun Jul 07 - Meeting 2
 * Check up on delegated work and responsibilities
 * Keep working if an extra feature is needed, and assign next bits of work and responsibilities
+* Introduce VueJS, and how we will be collaborating on our code 
 
 ## Sun Jul 14 - Meeting 3
 
