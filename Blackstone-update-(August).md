@@ -1,8 +1,14 @@
 ## Administrative Things:
 - Change Youth ID to numbers instead of random hash strings, i.e. 10001, 10002 etc. (I guess we can store the most recent ID number in realtime database, and increment it from there
+  - `RegisterNewYouth` should have a realtime database listener to obtain the next ID and 
 - Periods are done in 3 semesters: Fall, Spring, Summer
+  - Spring 19, Summer 19, Fall 19
 - New Youth are registered by parents, which is then fed to an approval system before being entered in Global Youth Profile
+  - We'll need to create a form for that, either on square space or at the log in screen
+  - We can repurpose `RegisterNewYouth` for this, but instead of creating a `Youth Profile`, it adds an entry to `GlobalYouthRegistration`
+  - `GlobalYouthRegistration` has documents with the period name i.e. `Fall 19`, which has a collection of applications.
 - Youth that are continuing on next semester fill out a returning application form
+  - This form will populate GlobalYouthRegistration, 
 - Firebase pricing is very ideal!
 - All Hours should have 2dp, just like real currency!
 
